@@ -7,32 +7,20 @@
 
 ## About and Techs
 
-* ### Techs
+## Docs Facts and links
 
-* ### Philosophy
+## Philosophy and Structuring
 
-* ### Structuring
+## How to use it and installation
 
-* ### How to use it
+## Governance and Community
 
-## Docs and Installation
+### License
 
-* ### Docs Links
+* KvSide released under the terms of the MPL License, Version 2.0. Please refer to the [LICENSE](LICENSE) file.
+* The provided assets are licensed and distributed under the terms of the CC BY, Version 4.0. Please refer to the [LICENSE](Assets/LICENSE)
 
-* ### Docs Facts
+## Social media Links
 
-* ### How to install
-
-## Other Facts
-
-* ### Governance & Community
-
-    ### License
-
-    * KvSide released under the terms of the MPL License, Version 2.0. Please refer to the [LICENSE](LICENSE) file.
-    * The provided assets are licensed and distributed under the terms of the CC BY, Version 4.0. Please refer to the [LICENSE](Assets/LICENSE)
-
-* ### Social media Links
-
-    [![Github](https://img.shields.io/badge/Github-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevKotX)
-    [![Github-Repo](https://img.shields.io/badge/Github--Repo-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevKotX/KvSide)
+[![Github](https://img.shields.io/badge/Github-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevKotX)
+[![Github-Repo](https://img.shields.io/badge/Github--Repo-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevKotX/KvSide)

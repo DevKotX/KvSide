@@ -4,8 +4,7 @@
 *.uix
 *.cnv
 *.Kiv
-*.kivx
-*.kivc
+*.kix
 
 #Media Files
 *.zcnv #Zip Canvas
@@ -15,7 +14,7 @@
 *.vcnv #Video Canvas
 *.mcnv #Model Canvas
 *.tcnv #Textures Canvas
-*.kcs  #KvSide-Canvas-Shader
+*.kxcs #KvSide-Cross Canvas-Shader
 
 #Binary Files
 *.klib #KvSide-Library
@@ -33,5 +32,5 @@ TasksFile.ksm
 
 #Other Files
 *.kdoc #KvSide-Document
-*.kcll #KvSide-Canvas-License-Lock
+*.klb  #KvSide-Library-Bundle
 *.kri  #KvSide-Runtime-installer
