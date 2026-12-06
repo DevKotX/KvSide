@@ -23,6 +23,5 @@
 ## Social media Links
 
 [![WebSide](https://img.shields.io/badge/WebSide-FFFFFF?style=for-the-badge)](https://devkotx.github.io)
-
 [![Github](https://img.shields.io/badge/Github-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevKotX)
 [![Github-Repo](https://img.shields.io/badge/Github--Repo-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevKotX/KvSide)
