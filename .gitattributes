@@ -1,5 +1,6 @@
 #copyright (c) 2026 DevKotX
-#Codes Files
+
+# Codes Files
 *.java text eol=lf
 *.hxx text eol=lf
 *.cxx text eol=lf
@@ -7,13 +8,16 @@
 *.mm text eol=lf
 *.m text eol=lf
 
-#Doc Files
+# Doc Files
 LICENSE text eol=lf
 README text eol=lf
 *.txt text eol=lf
 *.md text eol=lf
 
-#Build Files
+# Binary Files
+*.zip binary
+
+# Build Files
 Requirements.txt text eol=lf
 requirements.txt text eol=lf
 Pyproject.toml text eol=lf

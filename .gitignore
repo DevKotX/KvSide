@@ -1,6 +1,8 @@
 #copyright (c) 2026 DevKotX
 
-# Build files
+# Temp files
+!**/Logcat/.gitkeep
+**/Logcat/*
 .build/
 
 # Python files

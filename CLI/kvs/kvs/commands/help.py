@@ -3,13 +3,15 @@
 from kvs.modules.console import Console
 
 """Functions"""
-def main():
+def main(args=None):
     Console.write("----------List of commands----------", color="cyan")
+    Console.write("")
+    Console.write("Usage: kvs <command> [options]", color="green")
     Console.write("")
     Console.write("Project Commands: ", color="green")
     Console.write("    - run:   Run the project")
     Console.write("    - test:  Test the project")
-    Console.write("    - init:  Initialize a new project")
+    Console.write("    - init:  Create a new project")
     Console.write("    - info:  Display project information")
     Console.write("    - into:  Enter the project environment")
     Console.write("    - build: Build the project to a bundle")
@@ -31,11 +33,11 @@ def main():
 
     Console.write("")
     Console.write("Other Commands: ", color="green")
-    Console.write("    - help:    show the help information")
-    Console.write("    - task:    run a project task")
-    Console.write("    - link:    link with other device using kdl link tool")
-    Console.write("    - unlink:  unlink with other device using kdl link tool")
-    Console.write("    - config:  edit KvSide configuration file")
-    Console.write("    - version: show the current version of KvSide")
+    Console.write("    - help:    Show the help information")
+    Console.write("    - task:    Run a project task")
+    Console.write("    - link:    Link with other device using kdl link tool")
+    Console.write("    - unlink:  Unlink with other device using kdl link tool")
+    Console.write("    - config:  Edit KvSide configuration file")
+    Console.write("    - version: Show the current version of KvSide")
 
     return 0

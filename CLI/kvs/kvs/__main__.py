@@ -25,14 +25,14 @@ class Main:
         function = self.commands_dict.get("help")
         return function.main() if function else self.parser.print_help()
     def _show_error(self, message):
-        #LATER ...
+        ...
         sys.exit(2)
     def _link_commands(self, commands_dict):
         for command_name, command_module in commands_dict.items():
             parser = self.subparsers.add_parser(command_name)
             if hasattr(command_module, "link"):
                 command_module.link(parser)
-            parser.set_defaults(func=command_module.main)
+            parser.set_defaults(handler=command_module.main)
     def _load_commands(self):
         loaded_commands = {}
         for _, module_name, is_pkg in pkgutil.iter_modules(commands.__path__):
